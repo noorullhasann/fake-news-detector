@@ -1,0 +1,10 @@
+{
+  "labels": [
+    "FAKE",
+    "REAL"
+  ],
+  "training_rows": 60,
+  "train_accuracy": 1.0,
+  "test_accuracy": 1.0,
+  "model_type": "tfidf_logistic_regression"
+}
